@@ -7,8 +7,8 @@ To install shinySQLite package in R, run the following command (ensure you first
 
 Once you have the package installed run,
  
-``library(shinySQLite) 
-  runshinySQLite(dbname='')``
+```library(shinySQLite) 
+  runshinySQLite(dbname='')
  
 Or you can quickly  launch and use the demo app  by running,
  
