@@ -4,7 +4,6 @@ With shinySQLite, you can create data frames directly in shiny or upload data an
 To install shinySQLite package in R, run the following command (ensure you first install devtools):
 `devtools::install_github('nasilabednego/shinySQLite')`.
 Once you have the package installed, run 
-`library(shinySQLite)` then
-`runshinySQLite(dbname='')` 
+```library(shinySQLite) runshinySQLite(dbname='') 
 Or you can quickly  launch and use the demo app  by running  this code `shinySQLite::runshinySQLite(dbname='')`.
 Enter any dbname and enjoy! Anytime you call the same dbname, you will find all your db activities stored. 
